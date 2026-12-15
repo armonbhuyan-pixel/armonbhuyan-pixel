@@ -4,7 +4,7 @@ I'm a **B.Tech Computer Science and Bioscience** student at **Manipal University
 
 ### About Me
 - 🎓 **Education:** B.Tech in Computer Science and Bioscience, Manipal University Jaipur
-- 🤝 **Leadership:** Senior Coordinator at **IEEE Student Branch MUJ**
+- 🤝 **Activities:** Senior Coordinator at **IEEE Student Branch MUJ**
 - 💡 **Interests:** Software Development, Computational Biology, and UI/UX Design with **Figma**
 
 ### Focus Areas
