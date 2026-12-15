@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Armon Bhuyan 👋
 
-<!--
-**armonbhuyan-pixel/armonbhuyan-pixel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a **B.Tech Computer Science and Bioscience** student at **Manipal University Jaipur**, passionate about bridging technology, biology, and thoughtful user experiences.
 
-Here are some ideas to get you started:
+### About Me
+- 🎓 **Education:** B.Tech in Computer Science and Bioscience, Manipal University Jaipur
+- 🤝 **Leadership:** Senior Coordinator at **IEEE Student Branch MUJ**
+- 💡 **Interests:** Software Development, Computational Biology, and UI/UX Design with **Figma**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Focus Areas
+- **Software Development:** Building clean, reliable applications and exploring modern development tools.
+- **Computational Biology:** Learning how computational methods and data analysis apply to biological systems.
+- **UI/UX Design:** Designing intuitive, user-centered interfaces using Figma.
+
+Thanks for visiting my profile!
